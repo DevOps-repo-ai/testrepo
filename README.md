@@ -1,8 +1,1 @@
-test1
-
-
-
-njdnvsdnjuvnnvfdjnvufrnvuohevoueruvreuoiverio
-jnvjenvjrenhuvorenuvonreuovnreuonreiojvnioreiruoej
-kaejlenvioaerniuoejiorejipoerjgiprejigjreipgjeripgjvipjrgi
-.dot
+My first GitHub project
